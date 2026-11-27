@@ -942,6 +942,271 @@ a:focus-visible {
   border-top: 1px solid var(--line);
   background: #f1f2ec;
 }
+.activities-section {
+  border-top: 1px solid var(--line);
+  background:
+    radial-gradient(ellipse at 94% 4%, #e8ecdf75, transparent 29%),
+    #f8f9f5;
+}
+.activities-header {
+  display: flex;
+  align-items: flex-end;
+  justify-content: space-between;
+  gap: 32px;
+  margin-bottom: 38px;
+}
+.activities-header h2 {
+  margin: 20px 0 0;
+  font: 500 clamp(40px, 5vw, 60px)/1 "Space Grotesk", sans-serif;
+  letter-spacing: -0.07em;
+}
+.activities-intro {
+  max-width: 320px;
+  margin: 0 0 4px;
+  color: var(--muted);
+  font-size: 13px;
+  line-height: 1.8;
+}
+.activity-columns {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) 240px;
+  align-items: stretch;
+  gap: 16px;
+}
+.activity-subhead {
+  display: flex;
+  align-items: center;
+  gap: 9px;
+  margin-bottom: 14px;
+  color: #71804f;
+}
+.activity-subhead h3 {
+  margin: 0;
+  color: #3c4333;
+  font: 600 13px "Space Grotesk", sans-serif;
+}
+.hackathon-grid {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 10px;
+}
+.hackathon-card {
+  position: relative;
+  min-height: 222px;
+  overflow: hidden;
+  padding: 15px;
+  border: 1px solid #dfe4d5;
+  border-radius: 12px;
+  background: linear-gradient(145deg, #fff, #f4f6ef);
+  box-shadow: 0 8px 22px #30351f08;
+}
+.hackathon-card-top {
+  position: relative;
+  z-index: 1;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  color: #8a927c;
+  font: 9px var(--mono);
+}
+.activity-type {
+  display: inline-flex;
+  align-items: center;
+  padding: 5px 7px;
+  border: 1px solid #dbe2d1;
+  border-radius: 999px;
+  background: #ffffffd9;
+  color: #6e7d52;
+  font: 7px/1 var(--mono);
+  letter-spacing: 0.06em;
+}
+.hackathon-brand {
+  position: relative;
+  height: 62px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  overflow: hidden;
+  margin: 10px 0 12px;
+  border: 1px solid #e4e8de;
+  border-radius: 8px;
+  background:
+    radial-gradient(circle at 50% 50%, #dfe9d459 0 22px, transparent 23px),
+    #f8faf5;
+}
+.hackathon-brand img {
+  position: relative;
+  z-index: 1;
+  width: 82%;
+  height: 42px;
+  object-fit: contain;
+}
+.hackathon-card.orchestrate .hackathon-brand {
+  border-color: #d8e7d5;
+  background: linear-gradient(110deg, #eff8ee, #ffffff 72%);
+}
+.hackathon-card.astrava .hackathon-brand {
+  border-color: #252d2c;
+  background:
+    radial-gradient(circle at 50% 50%, #2c543f 0 22px, transparent 58px),
+    #111715;
+}
+.hackathon-card.astrava .hackathon-brand img {
+  width: 58px;
+  height: 58px;
+}
+.hackathon-card.nexora .hackathon-brand {
+  border-color: #c9d9dc;
+  background:
+    radial-gradient(circle at 52% 50%, #cae9ea99 0 26px, transparent 27px),
+    linear-gradient(120deg, #edf8f7, #f8fcfd);
+}
+.nexora-wordmark {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  color: #263d4c;
+  font: 700 15px/1 "Space Grotesk", sans-serif;
+  letter-spacing: 0.12em;
+}
+.nexora-wordmark b {
+  width: 31px;
+  height: 31px;
+  display: grid;
+  place-items: center;
+  border: 1px solid #80aeb3;
+  border-radius: 9px;
+  background: linear-gradient(145deg, #d7f0e4, #c9e4f1);
+  color: #3d7883;
+  font: 700 19px/1 "Space Grotesk", sans-serif;
+  letter-spacing: -0.08em;
+}
+.hackathon-card.nexora .nexora-wordmark span {
+  background: linear-gradient(90deg, #315d75, #3d9a8d);
+  background-clip: text;
+  color: transparent;
+}
+.hackathon-card.orchestrate .activity-type {
+  border-color: #c8e0c6;
+  color: #3e8750;
+}
+.hackathon-card.astrava .activity-type {
+  border-color: #d5e0e3;
+  color: #597987;
+}
+.hackathon-card.nexora .activity-type {
+  border-color: #c9dfe0;
+  color: #4e8586;
+}
+.hackathon-card::after {
+  position: absolute;
+  right: -35px;
+  bottom: -45px;
+  width: 100px;
+  height: 100px;
+  border: 1px solid #82977a20;
+  border-radius: 50%;
+  content: "";
+  pointer-events: none;
+}
+.hackathon-card h4 {
+  min-height: 38px;
+  margin: 0 0 11px;
+  color: #30372a;
+  font: 600 16px/1.2 "Space Grotesk", sans-serif;
+  letter-spacing: -0.03em;
+}
+.activity-meta {
+  display: grid;
+  gap: 6px;
+  color: #737b69;
+  font: 8px/1.4 var(--mono);
+}
+.activity-meta span,
+.organizer-location {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+}
+.activity-meta svg,
+.organizer-location svg {
+  flex: none;
+  color: #84936b;
+}
+.organizer-card {
+  position: relative;
+  min-height: 100%;
+  overflow: hidden;
+  display: flex;
+  align-items: flex-start;
+  flex-direction: column;
+  padding: 20px;
+  border: 1px solid #434a39;
+  border-radius: 13px;
+  background: linear-gradient(145deg, #30362a, #454d39 70%, #586345);
+  color: #f5f7ef;
+  box-shadow: 0 14px 30px #30351f18;
+}
+.organizer-card::after {
+  position: absolute;
+  right: -46px;
+  bottom: -48px;
+  width: 170px;
+  height: 170px;
+  border: 1px solid #ffffff1d;
+  border-radius: 50%;
+  box-shadow: 0 0 0 18px #ffffff09, 0 0 0 38px #ffffff06;
+  content: "";
+  pointer-events: none;
+}
+.organizer-icon {
+  width: 40px;
+  height: 40px;
+  display: grid;
+  place-items: center;
+  margin-bottom: 18px;
+  border: 1px solid #ffffff35;
+  border-radius: 10px;
+  background: #ffffff12;
+  color: #dce6c8;
+}
+.organizer-card .activity-type {
+  border-color: #ffffff35;
+  background: #ffffff12;
+  color: #d4dfbf;
+}
+.organizer-year {
+  margin: 17px 0 0;
+  color: #d5dfc2;
+  font: 9px var(--mono);
+  letter-spacing: 0.12em;
+}
+.organizer-card h3 {
+  margin: 6px 0 9px;
+  color: #fbfcf8;
+  font: 600 22px/1.15 "Space Grotesk", sans-serif;
+  letter-spacing: -0.05em;
+}
+.organizer-role {
+  margin: 0 0 14px;
+  color: #d4d9cb;
+  font-size: 11px;
+  line-height: 1.6;
+}
+.organizer-location {
+  margin-top: auto;
+  color: #c2cab6;
+  font: 8px/1.5 var(--mono);
+}
+.organizer-location svg {
+  color: #d0d9bf;
+}
+.organizer-arrow {
+  position: absolute;
+  top: 18px;
+  right: 18px;
+  color: #d3ddc1;
+}
 .education-header {
   display: flex;
   align-items: flex-end;
@@ -2244,6 +2509,37 @@ a:focus-visible {
   font-size: 12px;
   overflow-wrap: anywhere;
   transition: color 0.2s;
+}
+@media (max-width: 800px) {
+  .activities-header {
+    align-items: flex-start;
+    flex-direction: column;
+    gap: 14px;
+    margin-bottom: 28px;
+  }
+  .activity-columns {
+    grid-template-columns: 1fr;
+  }
+  .organizer-card {
+    min-height: 245px;
+  }
+}
+@media (max-width: 600px) {
+  .activities-header h2 {
+    font-size: 43px;
+  }
+  .hackathon-grid {
+    grid-template-columns: 1fr;
+  }
+  .hackathon-card {
+    min-height: 196px;
+  }
+  .hackathon-card h4 {
+    min-height: 0;
+  }
+  .organizer-card {
+    min-height: 265px;
+  }
 }
 .contact-details a:hover {
   color: #c4d0a6;

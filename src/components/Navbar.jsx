@@ -12,6 +12,7 @@ export default function Navbar() {
       </a>
       <nav className="nav-links" aria-label="Main navigation">
         <a href="#work">Work</a>
+        <a href="#activities">Activities</a>
         <a href="#education">Education</a>
         <a href="#certifications">Certifications</a>
         <a href="#skills">Skills</a>

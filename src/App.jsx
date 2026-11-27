@@ -3,6 +3,7 @@ import "./index.css";
 import Contact from "./components/Contact";
 import Certifications from "./components/Certifications";
 import Education from "./components/Education";
+import Activities from "./components/Activities";
 import Hero from "./components/Hero";
 import Navbar from "./components/Navbar";
 import Projects from "./components/Projects";
@@ -16,6 +17,7 @@ function App() {
       <main id="top">
         <Hero />
         <Projects />
+        <Activities />
         <Education />
         <Certifications />
         <Skills />
