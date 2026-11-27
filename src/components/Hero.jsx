@@ -41,7 +41,7 @@ export default function Hero() {
       </div>
 
       <figure className="hero-portrait">
-        <img src="/vinu.jpg" alt="Portrait of Vinu" />
+        <img src={`${import.meta.env.BASE_URL}vinu.jpg`} alt="Portrait of Vinu" />
         <figcaption>Mr. Vinumahanthesh G</figcaption>
       </figure>
     </section>

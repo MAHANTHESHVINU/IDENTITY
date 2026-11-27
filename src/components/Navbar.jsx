@@ -19,7 +19,7 @@ export default function Navbar() {
         <a href="#contact">Contact</a>
         <a
           className="resume-download"
-          href="/resume.pdf"
+          href={`${import.meta.env.BASE_URL}resume.pdf`}
           download="Vinumahanthesh-G-Resume.pdf"
         >
           <ArrowDownToLine size={13} aria-hidden="true" />
