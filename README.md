@@ -1,95 +1,229 @@
-<div align="center">
 
-# Vinumahanthesh G — Developer Portfolio
 
-**AI & Machine Learning Engineering Student building useful products with data and code.**
+\<div align="center">
 
-[![Live Portfolio](https://shields.io)](https://identity.office-mahanthesh.workers.dev/)
-[![GitHub](https://shields.io)](https://github.com/MAHANTHESHVINU)
-[![Email](https://shields.io)](mailto:office.mahanthesh@gmail.com)
+# ✨ Vinumahanthesh G
 
-<br />
+### AI & Machine Learning Engineer | Developer | Tech Enthusiast
 
-![React](https://shields.io)
-![Vite](https://shields.io)
-![TypeScript](https://shields.io)
-![CSS3](https://shields.io)
-![Framer Motion](https://shields.io)
-![Cloudflare Workers](https://shields.io)
+**Building intelligent solutions, exploring AI, and turning ideas into real-world products.**
 
-</div>
+\<img src="[https://readme-typing-svg.herokuapp.com?font=Fira+Code&weight=600&size=22&pause=1000&color=00D9FF&center=true&vCenter=true&width=600&lines=AI+%26+Machine+Learning+Student;Full+Stack+Developer;Python+%7C+React+%7C+TypeScript;Building+Projects+That+Matter](https://readme-typing-svg.herokuapp.com?font=Fira+Code\&weight=600\&size=22\&pause=1000\&color=00D9FF\&center=true\&vCenter=true\&width=600\&lines=AI+%26+Machine+Learning+Student;Full+Stack+Developer;Python+%7C+React+%7C+TypeScript;Building+Projects+That+Matter)" alt="Typing SVG" />
 
----
+\<br/>
 
-## Preview
+\<a href="[https://identity.office-mahanthesh.workers.dev/](https://identity.office-mahanthesh.workers.dev/)">
+&#x20; \<img src="[https://img.shields.io/badge/🌐\_Live_Portfolio-00D9FF?style=for-the-badge&logoColor=white](https://img.shields.io/badge/🌐_Live_Portfolio-00D9FF?style=for-the-badge\&logoColor=white)" />
+\</a>
+\<a href="[https://github.com/MAHANTHESHVINU](https://github.com/MAHANTHESHVINU)">
+&#x20; \<img src="[https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white](https://img.shields.io/badge/GitHub-181717?style=for-the-badge\&logo=github\&logoColor=white)" />
+\</a>
+\<a href="mailto\:office.mahanthesh\@gmail.com">
+&#x20; \<img src="[https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white](https://img.shields.io/badge/Email-EA4335?style=for-the-badge\&logo=gmail\&logoColor=white)" />
+\</a>
 
-> *Tip: Add a screenshot of your site at `public/preview.png` so it renders automatically right here on GitHub!*
+\<br/>\<br/>
 
-<div align="center">
-  <img src="./public/preview.png" alt="Vinumahanthesh G Portfolio Preview" width="100%" />
-</div>
+\<img src="[https://komarev.com/ghpvc/?username=MAHANTHESHVINU&label=PROFILE+VIEWS&color=00D9FF&style=for-the-badge](https://komarev.com/ghpvc/?username=MAHANTHESHVINU\&label=PROFILE+VIEWS\&color=00D9FF\&style=for-the-badge)" alt="Profile Views" />
 
----
-
-## Key Features
-
-| Category | Highlights |
-| :--- | :--- |
-| **Core Showcase** | Responsive sections for Projects, Education, Certifications, Technical Skills, Hackathons, and Event Organizing |
-| **Interactive Demos** | Project cards wired with direct **Source Code** and **Live Demo** links |
-| **Recruiter Ready** | One-click **Resume PDF download** served directly from static assets |
-| **Live Telemetry** | Real-time **IST (India Standard Time)** clock & live visitor counter |
-| **Visual Craft** | Custom illustrations, responsive grid layouts, and smooth Framer Motion transitions |
+\</div>
 
 ---
 
-## Project Architecture
+## 🚀 Portfolio Preview
+
+\<div align="center">
+
+\<a href="[https://identity.office-mahanthesh.workers.dev/](https://identity.office-mahanthesh.workers.dev/)">
+\<img src="./public/preview\.png" width="95%" alt="Portfolio Website Preview"/>
+\</a>
+
+[**🔗 Explore My Live Portfolio**](https://identity.office-mahanthesh.workers.dev/)
+
+\</div>
+
+---
+
+## 👨‍💻 About Me
+
+- 🎓 AI & Machine Learning Engineering Student
+- 💻 Interested in Software Development and Intelligent Systems
+- 🧠 Exploring Data Structures, Algorithms, and Machine Learning
+- ⚡ Building interactive web applications and practical projects
+- 🎯 Focused on continuous learning and solving real-world problems
+- 📍 Bengaluru, India
+
+---
+
+## 🛠️ Tech Stack
+
+\<div align="center">
+
+### Frontend Development
+
+\<img src="[https://skillicons.dev/icons?i=react,vite,ts,js,html,css](https://skillicons.dev/icons?i=react,vite,ts,js,html,css)" />
+
+### Programming & Backend
+
+\<img src="[https://skillicons.dev/icons?i=python,java,nodejs,cpp](https://skillicons.dev/icons?i=python,java,nodejs,cpp)" />
+
+### Tools & Platforms
+
+\<img src="[https://skillicons.dev/icons?i=git,github,vscode,cloudflare,linux](https://skillicons.dev/icons?i=git,github,vscode,cloudflare,linux)" />
+
+\</div>
+
+---
+
+## 🌟 Featured Portfolio Features
+
+\<table>
+\<tr>
+\<td width="50%">
+
+### 🎨 Modern UI
+
+- Responsive layouts
+- Smooth animations
+- Interactive components
+- Custom illustrations
+
+\</td>
+\<td width="50%">
+
+### 💼 Professional Showcase
+
+- Projects and achievements
+- Education and certifications
+- Technical skills
+- Hackathons and events
+
+\</td>
+\</tr>
+\<tr>
+\<td width="50%">
+
+### 📄 Recruiter Friendly
+
+- Downloadable resume
+- Direct project links
+- Live project demonstrations
+- Contact information
+
+\</td>
+\<td width="50%">
+
+### ⚡ Live Features
+
+- Real-time IST clock
+- Visitor counter
+- Framer Motion animations
+- Cloudflare deployment
+
+\</td>
+\</tr>
+\</table>
+
+---
+
+## 📂 Project Structure
 
 ```text
 Portfolio/
-├── public/                 # Static assets served at root
-│   ├── preview.png         # Social & Open Graph preview banner
-│   ├── resume.pdf          # Downloadable resume (replace in-place to update)
-│   └── favicon.svg         # Site icon
+│
+├── public/
+│   ├── preview.png
+│   ├── resume.pdf
+│   └── favicon.svg
+│
 ├── src/
-│   ├── components/         # Modular UI sections & interactive cards
-│   ├── data/               # Structured project, skill & certification metadata
-│   ├── index.css           # Global styling, theme variables & responsive rules
-│   └── main.jsx            # Application entry point
-└── index.html              # Document root & SEO / Open Graph meta tags
+│   ├── components/
+│   ├── data/
+│   ├── index.css
+│   └── main.jsx
+│
+├── index.html
+├── package.json
+└── README.md
 ```
 
 ---
 
-## Quick Start
+## ⚙️ Getting Started
 
-### 1. Local Development
-Requires **Node.js** and **npm**.
+### 1. Clone Repository
 
 ```bash
-# Clone the repository
-git clone https://github.com
+git clone https://github.com/MAHANTHESHVINU/Portfolio.git
 cd Portfolio
+```
 
-# Install dependencies & start dev server
+### 2. Install Dependencies
+
+```bash
 npm install
+```
+
+### 3. Run Development Server
+
+```bash
 npm run dev
 ```
 
-### 2. Production Build & Preview
+### 4. Build for Production
 
 ```bash
-npm run build      # Compiles production bundle into dist/
-npm run preview    # Previews the production build locally
+npm run build
 ```
-
-### 3. Updating Your Resume
-To update the downloadable resume without changing any code, simply replace **`public/resume.pdf`** with your latest version using the exact same filename.
 
 ---
 
-<div align="center">
+## 📊 GitHub Statistics
 
-Built by **[Vinumahanthesh G](https://github.com/MAHANTHESHVINU)** • Bengaluru, India
+\<div align="center">
 
-</div>
+\<img height="180" src="[https://github-readme-stats.vercel.app/api?username=MAHANTHESHVINU&show_icons=true&theme=tokyonight&hide_border=true&rank_icon=github](https://github-readme-stats.vercel.app/api?username=MAHANTHESHVINU\&show_icons=true\&theme=tokyonight\&hide_border=true\&rank_icon=github)" />
+
+\<img height="180" src="[https://github-readme-stats.vercel.app/api/top-langs/?username=MAHANTHESHVINU&layout=compact&theme=tokyonight&hide_border=true](https://github-readme-stats.vercel.app/api/top-langs/?username=MAHANTHESHVINU\&layout=compact\&theme=tokyonight\&hide_border=true)" />
+
+\<br/>
+
+\<img width="95%" src="[https://github-readme-streak-stats.herokuapp.com/?user=MAHANTHESHVINU&theme=tokyonight&hide_border=true](https://github-readme-streak-stats.herokuapp.com/?user=MAHANTHESHVINU\&theme=tokyonight\&hide_border=true)" />
+
+\</div>
+
+---
+
+## 🐍 Contribution Activity
+
+\<div align="center">
+
+\<img src="[https://raw.githubusercontent.com/MAHANTHESHVINU/MAHANTHESHVINU/output/github-contribution-grid-snake-dark.svg](https://raw.githubusercontent.com/MAHANTHESHVINU/MAHANTHESHVINU/output/github-contribution-grid-snake-dark.svg)" alt="GitHub Contribution Snake" />
+
+\</div>
+
+---
+
+## 🤝 Let's Connect
+
+\<div align="center">
+
+**Have an idea, opportunity, or interesting project? Let's connect!**
+
+\<a href="[https://identity.office-mahanthesh.workers.dev/](https://identity.office-mahanthesh.workers.dev/)"> \<img src="[https://img.shields.io/badge/Portfolio-Visit_My_Website-00D9FF?style=for-the-badge](https://img.shields.io/badge/Portfolio-Visit_My_Website-00D9FF?style=for-the-badge)" /> \</a>
+
+\<a href="[https://github.com/MAHANTHESHVINU](https://github.com/MAHANTHESHVINU)"> \<img src="[https://img.shields.io/badge/GitHub-Follow_Me-181717?style=for-the-badge&logo=github](https://img.shields.io/badge/GitHub-Follow_Me-181717?style=for-the-badge\&logo=github)" /> \</a>
+
+\<a href="mailto\:office.mahanthesh\@gmail.com"> \<img src="[https://img.shields.io/badge/Email-Contact_Me-EA4335?style=for-the-badge&logo=gmail&logoColor=white](https://img.shields.io/badge/Email-Contact_Me-EA4335?style=for-the-badge\&logo=gmail\&logoColor=white)" /> \</a>
+
+\<br/>\<br/>
+
+### ⭐ Thanks for visiting my profile!
+
+**If you like my work, consider giving my repositories a star!**
+
+\<br/>
+
+*Designed & Developed with ❤️ by Vinumahanthesh G*
+
+\</div>
