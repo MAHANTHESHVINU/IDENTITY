@@ -1,60 +1,95 @@
-# Vinumahanthesh G — Portfolio
+<div align="center">
 
-Personal portfolio for Vinumahanthesh G, an AI and Machine Learning Engineering student interested in building useful products with data and code.
+# Vinumahanthesh G — Developer Portfolio
 
-## Features
+**AI & Machine Learning Engineering Student building useful products with data and code.**
 
-- Responsive portfolio with projects, education, certifications, skills, hackathons, and event-organizing experience.
-- Project cards with source-code and live-demo links.
-- Resume download from the site.
-- Live date and time display in India Standard Time.
-- Visitor counter.
-- Custom illustrations and layouts built for the portfolio.
+[![Live Portfolio](https://shields.io)](https://identity.office-mahanthesh.workers.dev/)
+[![GitHub](https://shields.io)](https://github.com/MAHANTHESHVINU)
+[![Email](https://shields.io)](mailto:office.mahanthesh@gmail.com)
 
-## Built with
+<br />
 
-- React 19
-- Vite 8
-- TypeScript
-- CSS
-- Lucide React icons
-- Framer Motion
+![React](https://shields.io)
+![Vite](https://shields.io)
+![TypeScript](https://shields.io)
+![CSS3](https://shields.io)
+![Framer Motion](https://shields.io)
+![Cloudflare Workers](https://shields.io)
 
-## Run locally
+</div>
 
-Requirements: Node.js and npm.
+---
+
+## Preview
+
+> *Tip: Add a screenshot of your site at `public/preview.png` so it renders automatically right here on GitHub!*
+
+<div align="center">
+  <img src="./public/preview.png" alt="Vinumahanthesh G Portfolio Preview" width="100%" />
+</div>
+
+---
+
+## Key Features
+
+| Category | Highlights |
+| :--- | :--- |
+| **Core Showcase** | Responsive sections for Projects, Education, Certifications, Technical Skills, Hackathons, and Event Organizing |
+| **Interactive Demos** | Project cards wired with direct **Source Code** and **Live Demo** links |
+| **Recruiter Ready** | One-click **Resume PDF download** served directly from static assets |
+| **Live Telemetry** | Real-time **IST (India Standard Time)** clock & live visitor counter |
+| **Visual Craft** | Custom illustrations, responsive grid layouts, and smooth Framer Motion transitions |
+
+---
+
+## Project Architecture
+
+```text
+Portfolio/
+├── public/                 # Static assets served at root
+│   ├── preview.png         # Social & Open Graph preview banner
+│   ├── resume.pdf          # Downloadable resume (replace in-place to update)
+│   └── favicon.svg         # Site icon
+├── src/
+│   ├── components/         # Modular UI sections & interactive cards
+│   ├── data/               # Structured project, skill & certification metadata
+│   ├── index.css           # Global styling, theme variables & responsive rules
+│   └── main.jsx            # Application entry point
+└── index.html              # Document root & SEO / Open Graph meta tags
+```
+
+---
+
+## Quick Start
+
+### 1. Local Development
+Requires **Node.js** and **npm**.
 
 ```bash
+# Clone the repository
+git clone https://github.com
+cd Portfolio
+
+# Install dependencies & start dev server
 npm install
 npm run dev
 ```
 
-Vite prints a local URL in the terminal after the development server starts.
-
-## Build for production
+### 2. Production Build & Preview
 
 ```bash
-npm run build
-npm run preview
+npm run build      # Compiles production bundle into dist/
+npm run preview    # Previews the production build locally
 ```
 
-The production files are generated in `dist/`.
+### 3. Updating Your Resume
+To update the downloadable resume without changing any code, simply replace **`public/resume.pdf`** with your latest version using the exact same filename.
 
-## Update the resume
+---
 
-Replace `public/resume.pdf` with the latest PDF, keeping the same filename. The portfolio's Resume download link will then serve the updated file.
+<div align="center">
 
-## Project structure
+Built by **[Vinumahanthesh G](https://github.com/MAHANTHESHVINU)** • Bengaluru, India
 
-```text
-src/
-  components/   Portfolio sections and UI components
-  data/         Project details
-  index.css     Site styles
-public/         Resume, portrait, and static assets
-```
-
-## Contact
-
-- Email: [office.mahanthesh@gmail.com](mailto:office.mahanthesh@gmail.com)
-- GitHub: [MAHANTHESHVINU](https://github.com/MAHANTHESHVINU)
+</div>
